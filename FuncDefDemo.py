@@ -23,7 +23,6 @@ def summarize(*scores,**meta):
     avg= sum(scores)/len(scores)
     return {"average": avg, "metadata": meta}
 print(summarize(90, 80, 70, subject="meta", term=1))
-
 #area and perimeter of a circle
 
 
